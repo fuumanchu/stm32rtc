@@ -1,0 +1,17 @@
+--cpu Cortex-M3
+".\objects\main.o"
+".\objects\gp_drive.o"
+".\objects\lcd_1602_drive.o"
+".\objects\systick_time.o"
+".\objects\help_func.o"
+".\objects\i2c_drive.o"
+".\objects\pcf8574_drive.o"
+".\objects\rtc_drive.o"
+".\objects\timer_drive.o"
+".\objects\dht11.o"
+".\objects\startup_stm32f10x_md.o"
+".\objects\system_stm32f10x.o"
+--strict --scatter ".\Objects\rtc_clock.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\rtc_clock.map" -o .\Objects\rtc_clock.axf
